@@ -30,7 +30,7 @@ PostgreSQL · Lombok
 
 ## Anteprima
 
-![Dashboard](docs/dashboard.png)
+![Dashboard](docs/Dashboard 2.png)
 
 <p>
   <img src="docs/Calendario 7.png" alt="Calendario" width="49%">
