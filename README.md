@@ -22,4 +22,20 @@ PostgreSQL · Lombok
    (vedi `application.properties.example`)
 3. Avvia `CrmImmobiliareApplication`: il server parte su `http://localhost:8080`
 
+<p align="center">
+  <img src="docs/logo.png" alt="Estia" width="280">
+</p>
+
+# Estia: CRM immobiliare
+
+## Anteprima
+
+![Dashboard](docs/dashboard.png)
+
+<p>
+  <img src="docs/calendario.png" alt="Calendario" width="49%">
+  <img src="docs/matching.png" alt="Matching" width="49%">
+</p>
+
+
 Il frontend è nel repository `estia-frontend`.
