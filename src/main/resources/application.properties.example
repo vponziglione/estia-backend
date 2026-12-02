@@ -1,0 +1,4 @@
+spring.datasource.url=jdbc:postgresql://localhost:5432/crm_immobiliare
+spring.datasource.username=postgres
+spring.datasource.password=CAMBIAMI
+jwt.secret=CAMBIAMI_CON_UNA_STRINGA_LUNGA_E_CASUALE
