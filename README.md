@@ -33,7 +33,7 @@ PostgreSQL · Lombok
 ![Dashboard](docs/dashboard.png)
 
 <p>
-  <img src="docs/calendario.png" alt="Calendario" width="49%">
+  <img src="docs/Calendario 7.png" alt="Calendario" width="49%">
   <img src="docs/matching.png" alt="Matching" width="49%">
 </p>
 
