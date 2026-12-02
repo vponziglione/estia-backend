@@ -30,11 +30,11 @@ PostgreSQL · Lombok
 
 ## Anteprima
 
-![Dashboard](docs/Dashboard 2.png)
+![Dashboard](docs/dashboard.png)
 
 <p>
   <img src="docs/Calendario 7.png" alt="Calendario" width="49%">
-  <img src="docs/matching.png" alt="Matching" width="49%">
+  <img src="docs/Matching 6.png" alt="Matching" width="49%">
 </p>
 
 
