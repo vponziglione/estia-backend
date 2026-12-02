@@ -1,4 +1,4 @@
-# Estia: CRM immobiliare (backend)
+# Estia backend
 
 CRM verticale per agenzie immobiliari indipendenti: gestione contatti,
 immobili, trattative con pipeline a stati, matching automatico
