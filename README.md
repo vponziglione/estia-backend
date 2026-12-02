@@ -32,4 +32,4 @@ PostgreSQL · Lombok
 </p>
 
 
-Il frontend è nel repository `estia-frontend`.
+Il frontend è nel repository [estia-frontend](https://github.com/vponziglione/estia-frontend)..
