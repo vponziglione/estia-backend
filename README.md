@@ -22,11 +22,6 @@ PostgreSQL · Lombok
    (vedi `application.properties.example`)
 3. Avvia `CrmImmobiliareApplication`: il server parte su `http://localhost:8080`
 
-<p align="center">
-  <img src="docs/logo.png" alt="Estia" width="280">
-</p>
-
-
 ## Anteprima
 
 ![Dashboard](docs/dashboard.png)
