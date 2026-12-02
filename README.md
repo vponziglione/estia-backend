@@ -26,7 +26,6 @@ PostgreSQL · Lombok
   <img src="docs/logo.png" alt="Estia" width="280">
 </p>
 
-# Estia: CRM immobiliare
 
 ## Anteprima
 
